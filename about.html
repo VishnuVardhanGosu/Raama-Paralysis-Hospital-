@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Raama Paralysis Hospital & Physiotherapy Centre</title>
+    <meta name="description" content="Learn about Raama Paralysis Hospital & Physiotherapy Centre - providing compassionate care since 2000.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="healthcare-container">
+            <div class="header-content">
+                <a href="index.html" class="logo-container">
+                    <img src="https://raamahospital.lovable.app/assets/logo-Ioq8sZh3.png" alt="Raama Logo" class="logo">
+                    <div class="logo-text">
+                        <h1>Raama Paralysis Hospital & Physiotherapy Centre</h1>
+                        <p>Old Age Home For Bedridden</p>
+                    </div>
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact Us</a>
+                </nav>
+
+                <div class="flex items-center gap-4">
+                    <a href="tel:08662485960" class="btn-call btn-call-desktop" style="display: none;">
+                        <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        <span>Call Now</span>
+                    </a>
+
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <svg class="icon-lg" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menuIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-mobile" id="mobileNav">
+            <div class="healthcare-container">
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="tel:08662485960" class="flex items-center justify-center gap-2" style="background: var(--color-primary); color: var(--color-primary-foreground); margin-top: 0.5rem;">
+                        <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        <span>Call Now</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <span class="page-breadcrumb">Our Story</span>
+            <h1 class="healthcare-title">About Us</h1>
+            <p class="healthcare-subtitle">Providing compassionate care and expert rehabilitation since 2000</p>
+        </div>
+    </section>
+
+    <!-- Physiotherapy Centre Section -->
+    <section class="healthcare-section" style="background: var(--color-background);">
+        <div class="healthcare-container">
+            <div class="text-center" style="max-width: 48rem; margin: 0 auto;">
+                <span class="page-breadcrumb" style="background: var(--color-healthcare-blue-light); color: var(--color-primary);">
+                    Physiotherapy Centre
+                </span>
+                <h2 style="font-family: var(--font-serif); font-size: 2.25rem; font-weight: 700; color: var(--color-foreground); margin-bottom: 1.5rem;">
+                    Raama Paralysis Hospital & Physiotherapy Centre
+                </h2>
+                <p class="elder-base mb-8" style="color: var(--color-muted-foreground); line-height: 1.6;">
+                    Founded in 2000, our center specializes in physiotherapy for a wide range of conditions. Our trained physiotherapists use evidence-based techniques to support recovery, restore mobility, and improve overall well-being.
+                </p>
+
+                <h3 style="font-weight: 600; font-size: 1.125rem; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h3>
+                <div class="grid grid-cols-1 grid-cols-sm-2 gap-3 mb-8" style="max-width: 32rem; margin: 0 auto; text-align: left;">
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Cerebral palsy</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Stroke recovery</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Paralysis</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Post-surgery rehabilitation</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Sports injuries</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-secondary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">General musculoskeletal problems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Old Age Care Section -->
+    <section class="healthcare-section bg-muted">
+        <div class="healthcare-container">
+            <div class="text-center" style="max-width: 48rem; margin: 0 auto;">
+                <span class="page-breadcrumb" style="background: var(--color-healthcare-green-light); color: var(--color-secondary);">
+                    Old Age Home
+                </span>
+                <h2 style="font-family: var(--font-serif); font-size: 2.25rem; font-weight: 700; color: var(--color-foreground); margin-bottom: 1.5rem;">
+                    Old Age Care
+                </h2>
+                <p class="elder-base mb-8" style="color: var(--color-muted-foreground); line-height: 1.6;">
+                    Started in 2000, our Old Age Home provides a safe, caring, and comfortable environment for seniors. We cater to different health needs and ensure seniors feel at home and live with dignity. Our compassionate staff is available around the clock.
+                </p>
+
+                <h3 style="font-weight: 600; font-size: 1.125rem; color: var(--color-foreground); margin-bottom: 1rem;">Our Care Services:</h3>
+                <div class="grid grid-cols-1 grid-cols-sm-2 gap-3" style="max-width: 32rem; margin: 0 auto; text-align: left;">
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Chronic illness management</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Mobility support</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Mental well-being</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">24/7 nursing care</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Nutritious meals</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg class="icon-md" style="color: var(--color-primary); flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="elder-base" style="color: var(--color-foreground);">Safe living environment</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="healthcare-section" style="background: var(--color-background);">
+        <div class="healthcare-container">
+            <div class="text-center mb-12" style="max-width: 48rem; margin: 0 auto 4rem;">
+                <h2 class="healthcare-title mb-6">Our Core Values</h2>
+                <p class="healthcare-subtitle">The principles that guide everything we do</p>
+            </div>
+
+            <div class="grid grid-cols-1 grid-cols-md-3 gap-8">
+                <div class="healthcare-card text-center">
+                    <div style="width: 4rem; height: 4rem; margin: 0 auto 1.5rem; border-radius: 1rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center;">
+                        <svg class="icon-xl" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.5rem; color: var(--color-foreground); margin-bottom: 0.75rem;">
+                        Compassion
+                    </h3>
+                    <p class="elder-base" style="color: var(--color-muted-foreground);">
+                        We treat every patient with care and empathy.
+                    </p>
+                </div>
+
+                <div class="healthcare-card text-center">
+                    <div style="width: 4rem; height: 4rem; margin: 0 auto 1.5rem; border-radius: 1rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center;">
+                        <svg class="icon-xl" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.5rem; color: var(--color-foreground); margin-bottom: 0.75rem;">
+                        Trust
+                    </h3>
+                    <p class="elder-base" style="color: var(--color-muted-foreground);">
+                        25+ years of reliable healthcare service.
+                    </p>
+                </div>
+
+                <div class="healthcare-card text-center">
+                    <div style="width: 4rem; height: 4rem; margin: 0 auto 1.5rem; border-radius: 1rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center;">
+                        <svg class="icon-xl" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.5rem; color: var(--color-foreground); margin-bottom: 0.75rem;">
+                        Family
+                    </h3>
+                    <p class="elder-base" style="color: var(--color-muted-foreground);">
+                        Your loved ones become part of our family.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="healthcare-container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="Raama Logo">
+                        <div>
+                            <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.125rem;">Raama Paralysis Hospital & Physiotherapy Centre</h3>
+                            <p style="font-size: 0.875rem; opacity: 0.8;">Old Age Home For Bedridden</p>
+                        </div>
+                    </div>
+                    <p class="elder-base" style="opacity: 0.8; line-height: 1.6;">
+                        Providing compassionate care since 2000. Specialized in paralysis rehabilitation, physiotherapy, and elderly care services.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact Us</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <a href="tel:08662485960" class="footer-contact-item">
+                            <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <div>
+                                <p>08662485960</p>
+                                <p>8500506960</p>
+                                <p>9032649999</p>
+                            </div>
+                        </a>
+                        <div class="footer-contact-item">
+                            <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <p>Raama Paralysis Hospital & Physiotherapy Centre, 32-5-1, Rama Sastri Street, Prajashakthi Nagar, Sikhamani Centre, Vijayawada-520010, NTR District, Andhra Pradesh, INDIA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Working Hours</h4>
+                    <div class="footer-contact-item">
+                        <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <div>
+                            <p>Monday - Saturday: <span style="font-weight: 600;">9AM - 9PM</span></p>
+                            <p>Sunday: <span style="font-weight: 600;">9AM - 2PM</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="elder-sm">© 2000 - 2025 Raama Paralysis Hospital & Physiotherapy Centre. All rights reserved.</p>
+                <p class="flex items-center gap-2 elder-sm">
+                    Made with 
+                    <svg class="icon-sm" style="color: var(--color-healthcare-warm);" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                    for our patients
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileNav = document.getElementById('mobileNav');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuToggle.addEventListener('click', () => {
+            mobileNav.classList.toggle('active');
+            
+            if (mobileNav.classList.contains('active')) {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            } else {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            }
+        });
+    </script>
+</body>
+</html>

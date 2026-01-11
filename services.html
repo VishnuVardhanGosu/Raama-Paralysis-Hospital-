@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Raama Paralysis Hospital & Physiotherapy Centre</title>
+    <meta name="description" content="Comprehensive physiotherapy and elderly care services at Raama Paralysis Hospital.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+/* =========================
+   BASE
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f8fb;
+  color: #475569;
+}
+
+/* =========================
+   SECTION
+========================= */
+.aged-care-section {
+  padding: 80px 24px;
+}
+
+.aged-care-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* =========================
+   IMAGE
+========================= */
+.aged-care-image {
+  width: 100%;
+  height: 420px;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.aged-care-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.aged-care-content span {
+  display: inline-block;
+  color: #22c55e;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.aged-care-content h2 {
+  font-family: "Merriweather", serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 20px;
+  line-height: 1.2;
+}
+
+.aged-care-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .aged-care-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .aged-care-content h2 {
+    font-size: 36px;
+  }
+
+  .aged-care-image {
+    height: 360px;
+  }
+}
+</style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="healthcare-container">
+            <div class="header-content">
+                <a href="index.html" class="logo-container">
+                    <img src="https://raamahospital.lovable.app/assets/logo-Ioq8sZh3.png" alt="Raama Logo" class="logo">
+                    <div class="logo-text">
+                        <h1>Raama Paralysis Hospital & Physiotherapy Centre</h1>
+                        <p>Old Age Home For Bedridden</p>
+                    </div>
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html" class="active">Services</a>
+                    <a href="contact.html">Contact Us</a>
+                </nav>
+
+                <div class="flex items-center gap-4">
+                    <a href="tel:08662485960" class="btn-call btn-call-desktop" style="display: none;">
+                        <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        <span>Call Now</span>
+                    </a>
+
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <svg class="icon-lg" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menuIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-mobile" id="mobileNav">
+            <div class="healthcare-container">
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html" class="active">Services</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="tel:08662485960" class="flex items-center justify-center gap-2" style="background: var(--color-primary); color: var(--color-primary-foreground); margin-top: 0.5rem;">
+                        <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        <span>Call Now</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <span class="page-breadcrumb">What We Offer</span>
+            <h1 class="healthcare-title">Our Services</h1>
+            <p class="healthcare-subtitle">Comprehensive physiotherapy and elderly care services tailored to your needs</p>
+        </div>
+    </section>
+
+    <!-- Physiotherapy Services -->
+    <section class="healthcare-section" style="background: var(--color-background);">
+        <div class="healthcare-container">
+            <div class="text-center mb-12" style="max-width: 48rem; margin: 0 auto 4rem;">
+                <span class="page-breadcrumb" style="background: var(--color-healthcare-blue-light); color: var(--color-primary);">
+                    Physiotherapy Services
+                </span>
+                <h2 style="font-family: var(--font-serif); font-size: 2.25rem; font-weight: 700; color: var(--color-foreground); margin-bottom: 1.5rem;">
+                    Comprehensive Physiotherapy Care
+                </h2>
+                <p class="elder-base" style="color: var(--color-muted-foreground); line-height: 1.6;">
+                    We provide comprehensive and personalized physiotherapy care to help patients regain mobility, reduce pain, and improve overall quality of life. Our treatments are designed for patients of all ages, from children to seniors.
+                </p>
+            </div>
+
+            <!-- Accordion Items -->
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <!-- Cerebral Palsy -->
+                <div class="healthcare-card" style="border: none; padding: 1.5rem;">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4 text-left">
+                            <div style="width: 3rem; height: 3rem; border-radius: 0.75rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg class="icon-lg" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; color: var(--color-foreground);">
+                                    Cerebral Palsy & Pediatric Physiotherapy
+                                </h3>
+                                <p style="color: var(--color-muted-foreground); font-size: 0.875rem; margin-top: 0.25rem;">
+                                    Specialized physiotherapy care for children with Cerebral Palsy and other developmental conditions.
+                                </p>
+                            </div>
+                        </div>
+                        <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="grid grid-cols-1 grid-cols-md-2 gap-8" style="padding-top: 1rem; padding-left: 4rem;">
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Cerebral Palsy (Spastic, Athetoid, Ataxic, Mixed)
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Delayed Motor Development
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Developmental Delay
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Hypoxic Brain Injury
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Our Approach:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Neurodevelopmental Therapy (NDT)
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Posture & Balance Training
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Muscle Strengthening & Stretching
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Parent Education & Home Exercise Programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neurological Conditions -->
+                <div class="healthcare-card" style="border: none; padding: 1.5rem;">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4 text-left">
+                            <div style="width: 3rem; height: 3rem; border-radius: 0.75rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg class="icon-lg" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; color: var(--color-foreground);">
+                                    Neurological Conditions
+                                </h3>
+                                <p style="color: var(--color-muted-foreground); font-size: 0.875rem; margin-top: 0.25rem;">
+                                    Comprehensive rehabilitation for brain, spinal cord, and nerve disorders.
+                                </p>
+                            </div>
+                        </div>
+                        <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="grid grid-cols-1 grid-cols-md-2 gap-8" style="padding-top: 1rem; padding-left: 4rem;">
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Stroke (Paralysis / Hemiplegia)
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Traumatic Brain Injury (TBI)
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Spinal Cord Injury
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Parkinson's Disease
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">How We Help:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Improving muscle strength & tone
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Restoring movement and mobility
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Enhancing balance and coordination
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Training gait and posture
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Musculoskeletal Care  1-->
+                <div class="healthcare-card" style="border: none; padding: 1.5rem;">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4 text-left">
+                            <div style="width: 3rem; height: 3rem; border-radius: 0.75rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg class="icon-lg" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; color: var(--color-foreground);">
+                                    Musculoskeletal Conditions
+                                </h3>
+                                <p style="color: var(--color-muted-foreground); font-size: 0.875rem; margin-top: 0.25rem;">
+                                    Treatment for spine, joints, muscles, and post-surgical rehabilitation.
+                                </p>
+                            </div>
+                        </div>
+                        <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="grid grid-cols-1 grid-cols-md-2 gap-8" style="padding-top: 1rem; padding-left: 4rem;">
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Low Back Pain & Neck Pain
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Slip Disc & Sciatica
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Osteoarthritis
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Sports Injuries
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">How We Help:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>  
+                                        Pain relief techniques
+                                    </li>               
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Joint mobilization & stretching
+                                    </li>
+                                    <li class="flex items   
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Strengthening & conditioning exercises
+                                    </li>
+                                    <li class="flex items
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Post-surgical rehabilitation programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Musculoskeletal Care 2 -->
+                <div class="healthcare-card" style="border: none; padding: 1.5rem;">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4 text-left">
+                            <div style="width: 3rem; height: 3rem; border-radius: 0.75rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-6 h-6 text-secondary"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </div>
+                            <div>
+                                <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; color: var(--color-foreground);">
+                                    Aged Care Services
+                                </h3>
+                                <p style="color: var(--color-muted-foreground); font-size: 0.875rem; margin-top: 0.25rem;">
+Safe, compassionate, and professional care for elderly individuals.
+                                </p>
+                            </div>
+                        </div>
+                        <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="grid grid-cols-1 grid-cols-md-2 gap-8" style="padding-top: 1rem; padding-left: 4rem;">
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Low Back Pain & Neck Pain
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Slip Disc & Sciatica
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Osteoarthritis
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Sports Injuries
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">How We Help:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>  
+                                        Pain relief techniques
+                                    </li>               
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Joint mobilization & stretching
+                                    </li>
+                                    <li class="flex items   
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Strengthening & conditioning exercises
+                                    </li>
+                                    <li class="flex items
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Post-surgical rehabilitation programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Musculoskeletal Care  3-->
+                <div class="healthcare-card" style="border: none; padding: 1.5rem;">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4 text-left">
+                            <div style="width: 3rem; height: 3rem; border-radius: 0.75rem; background: rgba(30, 64, 175, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bed w-6 h-6 text-secondary"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>
+                            </div>
+                            <div>
+                                <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; color: var(--color-foreground);">
+                                    Bedridden & Palliative Care
+                                </h3>
+                                <p style="color: var(--color-muted-foreground); font-size: 0.875rem; margin-top: 0.25rem;">
+                                    Specialized, compassionate care focusing on comfort, dignity, and emotional well-being.
+                                </p>
+                            </div>
+                        </div>
+                        <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="grid grid-cols-1 grid-cols-md-2 gap-8" style="padding-top: 1rem; padding-left: 4rem;">
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">Conditions We Treat:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Low Back Pain & Neck Pain
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Slip Disc & Sciatica
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Osteoarthritis
+                                    </li>
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-secondary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Sports Injuries
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="font-weight: 600; color: var(--color-foreground); margin-bottom: 1rem;">How We Help:</h4>
+                                <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>  
+                                        Pain relief techniques
+                                    </li>               
+                                    <li class="flex items-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Joint mobilization & stretching
+                                    </li>
+                                    <li class="flex items   
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Strengthening & conditioning exercises
+                                    </li>
+                                    <li class="flex items
+-start gap-2 elder-base" style="color: var(--color-muted-foreground);">
+                                        <svg class="icon-md" style="color: var(--color-primary); margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        Post-surgical rehabilitation programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="aged-care-section">
+  <div class="aged-care-container">
+
+    <!-- IMAGE -->
+    <div class="aged-care-image">
+      <img src="https://raamahospital.lovable.app/assets/bedridden-care-Cn7rEyHO.jpg" alt="Aged Care Services">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="aged-care-content">
+      <span>Aged Care Services</span>
+      <h2>Compassionate Elderly Care</h2>
+      <p>
+        Our aged care services provide safe, compassionate, and professional
+        care for elderly individuals. We focus on comfort, dignity, and quality
+        of life for every resident.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="healthcare-container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="Raama Logo">
+                        <div>
+                            <h3 style="font-family: var(--font-serif); font-weight: 700; font-size: 1.125rem;">Raama Paralysis Hospital & Physiotherapy Centre</h3>
+                            <p style="font-size: 0.875rem; opacity: 0.8;">Old Age Home For Bedridden</p>
+                        </div>
+                    </div>
+                    <p class="elder-base" style="opacity: 0.8; line-height: 1.6;">
+                        Providing compassionate care since 2000. Specialized in paralysis rehabilitation, physiotherapy, and elderly care services.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <nav>
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact Us</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <a href="tel:08662485960" class="footer-contact-item">
+                            <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <div>
+                                <p>08662485960</p>
+                                <p>8500506960</p>
+                                <p>9032649999</p>
+                            </div>
+                        </a>
+                        <div class="footer-contact-item">
+                            <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <p>Raama Paralysis Hospital & Physiotherapy Centre, 32-5-1, Rama Sastri Street, Prajashakthi Nagar, Sikhamani Centre, Vijayawada-520010, NTR District, Andhra Pradesh, INDIA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Working Hours</h4>
+                    <div class="footer-contact-item">
+                        <svg class="icon-md" style="margin-top: 0.25rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                        <p>Sun: Closed</p>                  
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2000 - 2024 Raama Paralysis Hospital & Physiotherapy Centre. All rights reserved.</p> 
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileNav = document.getElementById('mobileNav');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuToggle.addEventListener('click', () => {
+            mobileNav.classList.toggle('open');
+            if (mobileNav.classList.contains('open')) {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            } else {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            }
+        });
+
+        function toggleAccordion(trigger) {
+            const content = trigger.nextElementSibling;
+            const icon = trigger.querySelector('.accordion-icon');
+
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>
